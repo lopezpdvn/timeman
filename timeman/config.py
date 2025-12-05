@@ -12,3 +12,4 @@ def get_default_profile():
         DEFAULT_PROFILE_FNAME)
     with open(default_profile_path) as f:
         return json.load(f)
+    second line
